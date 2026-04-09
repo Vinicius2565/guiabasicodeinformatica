@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia Básico de Informática</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-glow"></div>
+    <div class="container">
+      <div class="badge">📘 Inclusão Digital</div>
+      <h1 class="site-title">Guia Básico de<br><span class="highlight">Informática</span></h1>
+      <p class="site-subtitle">Aprenda o essencial para usar a tecnologia no dia a dia</p>
+      <div class="header-dots">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- SECTION 1: Internet -->
+      <section class="card reveal" aria-labelledby="internet-title">
+        <div class="card-icon" aria-hidden="true">🌐</div>
+        <div class="card-body">
+          <h2 id="internet-title" class="card-title">Como usar a Internet</h2>
+          <p class="card-text">
+            Abra um navegador como <strong>Google Chrome</strong> ou <strong>Edge</strong>, 
+            digite o endereço de um site na barra superior ou use a barra de pesquisa para 
+            encontrar o que precisa.
+          </p>
+          <a href="https://www.google.com" target="_blank" rel="noopener noreferrer" class="btn btn--blue">
+            <span>Acessar Google</span>
+            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"/></svg>
+          </a>
+        </div>
+        <div class="card-step" aria-hidden="true">01</div>
+      </section>
+
+      <!-- SECTION 2: E-mail -->
+      <section class="card reveal" aria-labelledby="email-title">
+        <div class="card-icon" aria-hidden="true">✉️</div>
+        <div class="card-body">
+          <h2 id="email-title" class="card-title">Como criar um E-mail</h2>
+          <p class="card-text">
+            Acesse o <strong>Gmail</strong>, clique em <em>"Criar conta"</em>, preencha 
+            seus dados pessoais e crie uma senha segura. Com o e-mail você pode enviar 
+            mensagens e acessar muitos serviços.
+          </p>
+          <a href="https://www.gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn--red">
+            <span>Criar conta no Gmail</span>
+            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"/></svg>
+          </a>
+        </div>
+        <div class="card-step" aria-hidden="true">02</div>
+      </section>
+
+      <!-- SECTION 3: WhatsApp -->
+      <section class="card reveal" aria-labelledby="whats-title">
+        <div class="card-icon" aria-hidden="true">💬</div>
+        <div class="card-body">
+          <h2 id="whats-title" class="card-title">Como usar o WhatsApp Web</h2>
+          <p class="card-text">
+            Acesse o <strong>WhatsApp Web</strong> pelo navegador, depois abra o aplicativo 
+            no seu celular, toque em <em>"Aparelhos conectados"</em> e escaneie o 
+            <strong>QR Code</strong> que aparece na tela.
+          </p>
+          <a href="https://web.whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn btn--green">
+            <span>Abrir WhatsApp Web</span>
+            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"/></svg>
+          </a>
+        </div>
+        <div class="card-step" aria-hidden="true">03</div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logo" aria-hidden="true">💡</div>
+      <p class="footer-title">Projeto de Extensão — Inclusão Digital</p>
+      <p class="footer-sub">Desenvolvido para auxiliar iniciantes no uso da tecnologia</p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
